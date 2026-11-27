@@ -71,3 +71,12 @@ Nome solicitado no briefing: `mvp-aluno03-petfinder`
 ## 10. Observações
 
 Este repositório contém a base inicial e o protótipo navegável do MVP. As funções que dependem do Supabase exigem as credenciais e a tabela configuradas. A captura de câmera e o GPS solicitam permissões do dispositivo.
+
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-11-27 at 15 43 39 (1)" src="https://github.com/user-attachments/assets/5e435f8c-0511-415b-8e8c-5e5102952317" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-11-27 at 15 43 39 (2)" src="https://github.com/user-attachments/assets/4476919a-644e-46a6-ba2f-7c3cdc22eb64" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-11-27 at 15 43 39 (3)" src="https://github.com/user-attachments/assets/bbd10369-3f85-46f7-a397-04ef5840ab92" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-11-27 at 15 43 39" src="https://github.com/user-attachments/assets/db59c1db-26f4-423b-8845-564565ef142e" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-11-27 at 15 43 38 (1)" src="https://github.com/user-attachments/assets/733324c3-4bb7-4c6b-b780-5111fdf57c68" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-11-27 at 15 43 38" src="https://github.com/user-attachments/assets/3443888d-2cdb-4aaa-b5a9-3fd5fbaf09e4" />
+
